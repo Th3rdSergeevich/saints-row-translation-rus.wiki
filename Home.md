@@ -1,1 +1,3 @@
-Welcome to the saints-row-translation-rus wiki!
+Добро пожаловать на вики-страницу, посвященную проекту перевода Saints Row. Здесь приведены инструкции по работе с проектом, основные соглашения по именовании, а также ЧаВо по проекту.
+
+По всем вопросам обращаться сюда: [@th3rdsergeevich@mastodon.ml](https://mastodon.ml/@th3rdsergeevich)
